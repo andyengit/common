@@ -1,0 +1,19 @@
+.o_product_catalog_tags {
+    .o_field_widget {
+        width: 100%;
+    }
+
+    .o_field_tags {
+        gap: 0.25rem;
+    }
+
+    .o_tag {
+        max-width: 100%;
+        font-size: 0.75rem;
+        line-height: 1.2;
+    }
+
+    .o_tag_badge_text {
+        max-width: 100%;
+    }
+}

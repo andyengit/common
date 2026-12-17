@@ -1,0 +1,41 @@
+.o_product_catalog_pricelists {
+    .o_product_catalog_pricelist_table {
+        tr td:nth-child(1) {
+            width: 38%;
+        }
+
+        tr td:nth-child(2):last-child {
+            width: 62%;
+        }
+
+        tr td:nth-child(2):not(:last-child),
+        tr td:nth-child(3) {
+            width: 31%;
+        }
+    }
+
+    .o_product_catalog_pricelist_vat_prices {
+        display: flex;
+        flex-direction: column;
+        gap: 0.15rem;
+    }
+
+    .o_product_catalog_pricelist_vat_price {
+        display: flex;
+        justify-content: flex-end;
+        align-items: baseline;
+        gap: 0.25rem;
+        white-space: nowrap;
+    }
+
+    .o_product_catalog_pricelist_vat_label {
+        font-size: 0.6875rem;
+        color: #6c757d;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+    }
+
+    .o_product_catalog_pricelist_vat_amount {
+        font-variant-numeric: tabular-nums;
+    }
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_view_kanban_catalog_tags" model="ir.ui.view">
+        <field name="name">product.view.kanban.catalog.tags</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_view_kanban_catalog" />
+        <field name="priority">95</field>
+        <field name="arch" type="xml">
+            <xpath expr="//kanban/field[@name='id']" position="after">
+                <field name="all_product_tag_ids" />
+            </xpath>
+            <xpath
+                expr="//t[@t-name='card']//div[@name='o_kanban_price']"
+                position="before"
+            >
+                <div
+                    t-if="record.all_product_tag_ids.raw_value.length"
+                    class="o_product_catalog_tags d-flex flex-wrap gap-1 my-1"
+                >
+                    <field
+                        name="all_product_tag_ids"
+                        widget="many2many_tags"
+                        readonly="1"
+                        options="{'no_create': True, 'no_create_edit': True}"
+                    />
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>
