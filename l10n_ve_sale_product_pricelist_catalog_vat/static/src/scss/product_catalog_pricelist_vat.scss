@@ -1,16 +1,20 @@
+.o_kanban_view.o_product_catalog_pricelist_kanban .o_kanban_renderer {
+    --KanbanRecord-width: 32rem;
+}
+
 .o_product_catalog_pricelists {
     .o_product_catalog_pricelist_table {
         tr td:nth-child(1) {
-            width: 38%;
+            width: 36%;
         }
 
         tr td:nth-child(2):last-child {
-            width: 62%;
+            width: 64%;
         }
 
         tr td:nth-child(2):not(:last-child),
         tr td:nth-child(3) {
-            width: 31%;
+            width: 32%;
         }
     }
 
@@ -18,14 +22,16 @@
         display: flex;
         flex-direction: column;
         gap: 0.15rem;
+        min-width: 0;
     }
 
     .o_product_catalog_pricelist_vat_price {
         display: flex;
+        flex-wrap: wrap;
         justify-content: flex-end;
         align-items: baseline;
-        gap: 0.25rem;
-        white-space: nowrap;
+        column-gap: 0.25rem;
+        min-width: 0;
     }
 
     .o_product_catalog_pricelist_vat_label {
@@ -37,5 +43,6 @@
 
     .o_product_catalog_pricelist_vat_amount {
         font-variant-numeric: tabular-nums;
+        white-space: nowrap;
     }
 }
